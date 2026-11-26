@@ -1,0 +1,51 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.*
+*.env
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production builds & cache files
+.next/
+out/
+build/
+dist/
+.cache/
+.eslintcache
+.turbo/
+.npm/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+*.tmp
+*.bak
+
+# Uploads and temporary data
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/backups/
+scratch/
+.vercel
+
+# Certificates & keys
+*.pem
+*.key
+*.cert
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
